@@ -1,0 +1,14 @@
+[
+  { "month": "Jan", "revenue": 120000, "expense": 90000 },
+  { "month": "Feb", "revenue": 132000, "expense": 95000 },
+  { "month": "Mar", "revenue": 128000, "expense": 97000 },
+  { "month": "Apr", "revenue": 140000, "expense": 101000 },
+  { "month": "May", "revenue": 150000, "expense": 110000 },
+  { "month": "Jun", "revenue": 158000, "expense": 114000 },
+  { "month": "Jul", "revenue": 162000, "expense": 118000 },
+  { "month": "Aug", "revenue": 170000, "expense": 121000 },
+  { "month": "Sep", "revenue": 168000, "expense": 120000 },
+  { "month": "Oct", "revenue": 175000, "expense": 125000 },
+  { "month": "Nov", "revenue": 180000, "expense": 127500 },
+  { "month": "Dec", "revenue": 190000, "expense": 131000 }
+]

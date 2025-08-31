@@ -1,0 +1,5 @@
+{
+  "accountsPayable": { "title": "Accounts Payable", "value": 254300, "delta": -2.1 },
+  "accountsReceivable": { "title": "Accounts Receivable", "value": 412750, "delta": 3.4 },
+  "cashOnHand": { "title": "Cash On Hand", "value": 189420, "delta": 1.2 }
+}

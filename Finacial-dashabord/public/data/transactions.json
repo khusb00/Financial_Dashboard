@@ -1,0 +1,92 @@
+[
+  {
+    "id": "INV-1001",
+    "date": "2025-01-15",
+    "type": "Invoice",
+    "party": "Acme Corp",
+    "category": "AR",
+    "amount": 18500,
+    "status": "Open"
+  },
+  {
+    "id": "PAY-2001",
+    "date": "2025-01-18",
+    "type": "Payment",
+    "party": "Northwind",
+    "category": "AP",
+    "amount": -7400,
+    "status": "Cleared"
+  },
+  {
+    "id": "INV-1002",
+    "date": "2025-02-02",
+    "type": "Invoice",
+    "party": "Globex",
+    "category": "AR",
+    "amount": 22600,
+    "status": "Overdue"
+  },
+  {
+    "id": "BIL-3001",
+    "date": "2025-02-10",
+    "type": "Bill",
+    "party": "SupplyCo",
+    "category": "AP",
+    "amount": -9400,
+    "status": "Open"
+  },
+  {
+    "id": "PAY-2002",
+    "date": "2025-02-12",
+    "type": "Payment",
+    "party": "Acme Corp",
+    "category": "AR",
+    "amount": -18500,
+    "status": "Cleared"
+  },
+  {
+    "id": "INV-1003",
+    "date": "2025-03-01",
+    "type": "Invoice",
+    "party": "Soylent LLC",
+    "category": "AR",
+    "amount": 14250,
+    "status": "Open"
+  },
+  {
+    "id": "BIL-3002",
+    "date": "2025-03-08",
+    "type": "Bill",
+    "party": "OfficePro",
+    "category": "AP",
+    "amount": -3200,
+    "status": "Cleared"
+  },
+  {
+    "id": "PAY-2003",
+    "date": "2025-03-22",
+    "type": "Payment",
+    "party": "Globex",
+    "category": "AR",
+    "amount": -22600,
+    "status": "Cleared"
+  },
+  {
+    "id": "INV-1004",
+    "date": "2025-04-06",
+    "type": "Invoice",
+    "party": "Initech",
+    "category": "AR",
+    "amount": 19900,
+    "status": "Open"
+  },
+  {
+    "id": "BIL-3003",
+    "date": "2025-04-09",
+    "type": "Bill",
+    "party": "IT Services Inc",
+    "category": "AP",
+    "amount": -12200,
+    "status": "Overdue"
+  }
+]
