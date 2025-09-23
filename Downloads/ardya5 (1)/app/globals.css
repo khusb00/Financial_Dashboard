@@ -1,0 +1,261 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated to black theme with purple accents */
+  --background: #0a0a0a;
+  --foreground: #ffffff;
+  --card: #1a1a1a;
+  --card-foreground: #f5f5f5;
+  --popover: #1a1a1a;
+  --popover-foreground: #ffffff;
+  --primary: #8b5cf6;
+  --primary-foreground: #ffffff;
+  --secondary: #262626;
+  --secondary-foreground: #d4d4d8;
+  --muted: #171717;
+  --muted-foreground: #a1a1aa;
+  --accent: #a78bfa;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #333333;
+  --input: #171717;
+  --ring: #8b5cf6;
+  --chart-1: #8b5cf6;
+  --chart-2: #a78bfa;
+  --chart-3: #c4b5fd;
+  --chart-4: #ddd6fe;
+  --chart-5: #ede9fe;
+  --radius: 0.75rem;
+  --sidebar: #0a0a0a;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #8b5cf6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #262626;
+  --sidebar-accent-foreground: #d4d4d8;
+  --sidebar-border: #333333;
+  --sidebar-ring: #8b5cf6;
+}
+
+.dark {
+  --background: #0f0f0f;
+  --foreground: #fafafa;
+  --card: #1a1a1a;
+  --card-foreground: #f5f5f5;
+  --popover: #1a1a1a;
+  --popover-foreground: #fafafa;
+  --primary: #8b5cf6;
+  --primary-foreground: #ffffff;
+  --secondary: #262626;
+  --secondary-foreground: #d4d4d8;
+  --muted: #171717;
+  --muted-foreground: #a1a1aa;
+  --accent: #a78bfa;
+  --accent-foreground: #ffffff;
+  --destructive: #f87171;
+  --destructive-foreground: #ffffff;
+  --border: #262626;
+  --input: #171717;
+  --ring: #8b5cf6;
+  --chart-1: #8b5cf6;
+  --chart-2: #a78bfa;
+  --chart-3: #c4b5fd;
+  --chart-4: #ddd6fe;
+  --chart-5: #ede9fe;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --sidebar: #0f0f0f;
+  --sidebar-foreground: #fafafa;
+  --sidebar-primary: #8b5cf6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #262626;
+  --sidebar-accent-foreground: #d4d4d8;
+  --sidebar-border: #262626;
+  --sidebar-ring: #8b5cf6;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Updated WhatsApp-style doodle background pattern */
+.doodle-bg {
+  background-image: radial-gradient(circle at 20% 50%, rgba(139, 92, 246, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(167, 139, 250, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 40% 80%, rgba(139, 92, 246, 0.04) 0%, transparent 50%);
+  position: relative;
+}
+
+.doodle-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("data:image/svg+xml,%3Csvg width='200' height='200' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23444444' stroke-width='1' opacity='0.4'%3E%3Ccircle cx='20' cy='30' r='3'/%3E%3Cpath d='M40 20 L50 30 L40 40'/%3E%3Cpath d='M80 15 L90 25 M90 15 L80 25'/%3E%3Cpath d='M120 25 Q130 15 140 25 Q130 35 120 25'/%3E%3Cpath d='M160 20 L170 30 L160 40 L150 30 Z'/%3E%3Cpath d='M30 70 Q40 60 50 70 Q40 80 30 70'/%3E%3Ccircle cx='80' cy='70' r='4' fill='none'/%3E%3Cpath d='M110 65 L120 75 M120 65 L110 75'/%3E%3Cpath d='M150 70 C150 65 155 65 155 70 C155 75 150 75 150 70'/%3E%3Cpath d='M180 65 L190 70 L180 75'/%3E%3Cpath d='M25 120 L35 110 L45 120 L35 130 Z'/%3E%3Ccircle cx='70' cy='120' r='5' fill='none'/%3E%3Cpath d='M100 115 Q110 105 120 115'/%3E%3Cpath d='M140 120 L150 110 M150 120 L140 110'/%3E%3Cpath d='M170 115 C175 115 175 125 170 125 C165 125 165 115 170 115'/%3E%3Cpath d='M15 160 Q25 150 35 160'/%3E%3Ccircle cx='60' cy='165' r='3'/%3E%3Cpath d='M85 160 L95 170 L85 180'/%3E%3Cpath d='M115 165 C120 160 125 165 120 170 C115 175 110 170 115 165'/%3E%3Cpath d='M145 160 L155 170 M155 160 L145 170'/%3E%3Cpath d='M175 165 Q185 155 195 165'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  background-repeat: repeat;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* Professional hover effects */
+.hover-lift {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.hover-scale {
+  transition: transform 0.2s ease-in-out;
+}
+
+.hover-scale:hover {
+  transform: scale(1.02);
+}
+
+/* Subtle animations for professional feel */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes pulse-subtle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 4s ease-in-out infinite;
+}
+
+/* Doodle line animations */
+.doodle-line {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: draw 2s ease-in-out forwards;
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Added glitter effect for ARDYA heading and rocket */
+@keyframes glitter {
+  0%,
+  100% {
+    text-shadow: 0 0 5px #8b5cf6, 0 0 10px #8b5cf6, 0 0 15px #8b5cf6, 0 0 20px #8b5cf6;
+    filter: drop-shadow(0 0 3px #a78bfa);
+  }
+  25% {
+    text-shadow: 0 0 2px #a78bfa, 0 0 8px #a78bfa, 0 0 12px #a78bfa, 0 0 18px #a78bfa;
+    filter: drop-shadow(0 0 5px #8b5cf6);
+  }
+  50% {
+    text-shadow: 0 0 8px #c4b5fd, 0 0 15px #c4b5fd, 0 0 20px #c4b5fd, 0 0 25px #c4b5fd;
+    filter: drop-shadow(0 0 4px #ddd6fe);
+  }
+  75% {
+    text-shadow: 0 0 3px #8b5cf6, 0 0 12px #8b5cf6, 0 0 18px #8b5cf6, 0 0 22px #8b5cf6;
+    filter: drop-shadow(0 0 6px #a78bfa);
+  }
+}
+
+.glitter-text {
+  animation: glitter 3s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 5px #8b5cf6) drop-shadow(0 0 10px #a78bfa) drop-shadow(0 0 15px #c4b5fd);
+    transform: scale(1);
+  }
+  25% {
+    filter: drop-shadow(0 0 8px #a78bfa) drop-shadow(0 0 12px #8b5cf6) drop-shadow(0 0 18px #ddd6fe);
+    transform: scale(1.02);
+  }
+  50% {
+    filter: drop-shadow(0 0 12px #c4b5fd) drop-shadow(0 0 18px #8b5cf6) drop-shadow(0 0 25px #a78bfa);
+    transform: scale(1.05);
+  }
+  75% {
+    filter: drop-shadow(0 0 6px #8b5cf6) drop-shadow(0 0 15px #a78bfa) drop-shadow(0 0 20px #c4b5fd);
+    transform: scale(1.02);
+  }
+}
+
+.sparkle-effect {
+  animation: sparkle 4s ease-in-out infinite;
+}
